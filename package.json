@@ -1,0 +1,11 @@
+{
+  "name": "spotify-website",
+  "version": "1.0.0",
+  "description": "Custom Spotify-like music player",
+  "scripts": {
+    "dev": "live-server --port=5500"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
